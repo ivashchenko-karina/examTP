@@ -18,7 +18,7 @@ def main():
     args = parser.parse_args()
 
     if args.n is not None:
-        print(fibonacci(args.n))
+        print(f"Число Фібоначчі для n={args.n}: {fibonacci(args.n)}")
         return
 
     while True:
